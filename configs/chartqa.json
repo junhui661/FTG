@@ -1,0 +1,9 @@
+{
+  "model": "sdar",
+  "checkpoint": "SDAR-VL-Instruct-4B",
+  "task": "chartqa",
+  "mode": "image",
+  "method": "native",
+  "tau": 0.8,
+  "split": "val"
+}

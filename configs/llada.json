@@ -1,0 +1,16 @@
+{
+  "model": "llada8b",
+  "checkpoint": "LLaDA-8B-Instruct",
+  "task": "gsm8k",
+  "method": "ftg",
+  "gamma": 1,
+  "tau": 0.8,
+  "block": 32,
+  "lengths": {
+    "gsm8k": 256,
+    "math500": 512,
+    "humaneval": 512,
+    "mbpp": 512,
+    "svamp": 256
+  }
+}

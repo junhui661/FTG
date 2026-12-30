@@ -1,0 +1,7 @@
+torchvision==0.23.0
+pillow==11.3.0
+requests>=2.32
+scipy>=1.14
+nltk>=3.9
+pycocoevalcap==1.2
+pyarrow>=16

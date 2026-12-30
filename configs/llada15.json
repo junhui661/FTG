@@ -1,0 +1,14 @@
+{
+  "model": "llada15",
+  "checkpoint": "LLaDA-1.5",
+  "task": "gsm8k",
+  "method": "ftg",
+  "gamma": 1,
+  "tau": 0.8,
+  "block": 32,
+  "lengths": {
+    "gsm8k": 256,
+    "svamp": 256
+  },
+  "split": "heldout"
+}
